@@ -9,7 +9,7 @@ Additionally an index file is generated `<package>_index.md`
 
 For DAGrunner, see [here](https://github.com/MetOffice/dagrunner/tree/main/docs)
 
-![image](https://github.com/MetOffice/dagrunner/assets/2071643/85e1c0bd-3d6f-462a-8f9d-a43343edf238)
+![image](https://github.com/MetOffice/dagrunner/assets/2071643/32714e11-25d7-4301-a5e3-c5c0c4065f79)
 
 ## Guide to the reference documentation
 
@@ -33,6 +33,6 @@ Taking a look at one of the modules (`dagrunner.execute_graph`):
 
 Syntax of the `dagrunner.execute_graph.plugin_executor` docstring (see [here](https://github.com/MetOffice/dagrunner/blob/113899d05669cd316854e83e9279cb00eb9eba08/dagrunner/execute_graph.py#L46-L65)):
 
-![image](https://github.com/MetOffice/dagrunner/assets/2071643/0a116cea-fdfb-4f99-aab6-7f87e2bfa17f)
+![image](https://github.com/MetOffice/dagrunner/assets/2071643/f218526a-4fff-4e44-857e-7c6f4c685641)
 
 Note that any [github flavoured markdown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) is supported and module/function/class/method docstrings are parsed and included in the resulting reference documentation files.
