@@ -7,6 +7,7 @@ A script has been written to generate markdown reference documentation from a py
     gen_docs dagrunner .
 
 This will generate files for your package with the following naming `<package>.<subpackage>.<module>.md`
+
 Additionally an index file is generated `<package>_index.md`
 
 For DAGrunner, see [here](https://github.com/MetOffice/dagrunner/tree/main/docs)
