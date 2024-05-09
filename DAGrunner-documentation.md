@@ -2,7 +2,7 @@ Sphinx syntax and subsequently building documentation can be fraught with frustr
 
 ## Reference documentation
 
-A script has been written to generate markdown reference documentation from a python package.  This python script is available at [docs/gen_docs](https://github.com/MetOffice/dagrunner/blob/main/docs/gen_docs).  For DAGrunner, writing to the current working directory (docs), this would be done as follows:
+A script has been written to generate markdown reference documentation from a python package.  This python script is available at [docs/gen_docs](https://github.com/MetOffice/dagrunner/blob/main/docs/gen_docs).  This is a WIP and will likely improve over time.  It may also become pulled out into its own repository if deemed useful elsewhere.  For DAGrunner, writing to the current working directory (docs), this would be done as follows:
 
     gen_docs dagrunner .
 
