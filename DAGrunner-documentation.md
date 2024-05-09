@@ -1,6 +1,8 @@
 Sphinx syntax and subsequently building documentation can be fraught with frustration and burden.  It is for this reason that it was decided to experiment with an alternative approach, which is to take advantage of native [github markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) rendering support.
 
-To that end, a script has been written to generate markdown reference documentation from a python package.  This python script is available at [docs/gen_docs](https://github.com/MetOffice/dagrunner/blob/main/docs/gen_docs).  For DAGrunner, writing to the current working directory (docs), this would be done as follows:
+## Reference documentation
+
+A script has been written to generate markdown reference documentation from a python package.  This python script is available at [docs/gen_docs](https://github.com/MetOffice/dagrunner/blob/main/docs/gen_docs).  For DAGrunner, writing to the current working directory (docs), this would be done as follows:
 
     gen_docs dagrunner .
 
