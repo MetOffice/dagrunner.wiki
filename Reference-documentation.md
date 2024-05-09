@@ -7,19 +7,29 @@ To that end, a script has been written to generate markdown reference documentat
 This will generate files for your package with the following naming `<package>.<subpackage>.<module>.md`
 Additionally an index file is generated `<package>_index.md`
 
+For DAGrunner, see [here](https://github.com/MetOffice/dagrunner/tree/main/docs)
+
+![image](https://github.com/MetOffice/dagrunner/assets/2071643/85e1c0bd-3d6f-462a-8f9d-a43343edf238)
+
 ## Guide to the reference documentation
 
 From the `README.md`, we can access the reference documentation by following the link:
 
-![image](https://github.com/MetOffice/dagrunner/assets/2071643/fd1bd6c5-0222-4e0c-b53f-3e691184dbd5)
+![image](https://github.com/MetOffice/dagrunner/assets/2071643/bab42858-3a62-44b6-aea1-a528bda0562f)
 
-Here is a preview of the index that the above link takes us to:
+----
 
-![image](https://github.com/MetOffice/dagrunner/assets/2071643/29127f69-4c2e-43c4-b91c-492b82f724b3)
+Here is a preview of the index that the above link takes us to, giving us an overview of package:
+
+![image](https://github.com/MetOffice/dagrunner/assets/2071643/acc9da22-d558-41fe-b9ba-5c9e2f1f4d31)
+
+----
 
 Taking a look at one of the modules (`dagrunner.execute_graph`):
 
-![image](https://github.com/MetOffice/dagrunner/assets/2071643/311fbdb6-6ecc-4207-a726-f9f706e0cdc4)
+![image](https://github.com/MetOffice/dagrunner/assets/2071643/7feda9d3-0786-4831-b1ab-51aef340eda6)
+
+----
 
 Syntax of the `dagrunner.execute_graph.plugin_executor` docstring (see [here](https://github.com/MetOffice/dagrunner/blob/113899d05669cd316854e83e9279cb00eb9eba08/dagrunner/execute_graph.py#L46-L65)):
 
