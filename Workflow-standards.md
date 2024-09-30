@@ -40,3 +40,11 @@ View your pytest coverage report:
     - Do nothing.
 
 Look at the dagrunner github action [here](https://github.com/MetOffice/dagrunner/blob/09404c3d4088646fff8e33310957b5a0a9d41d14/.github/workflows/tests.yml#L83-L149)
+
+## pre-commit usage
+
+https://github.com/MetOffice/dagrunner/blob/09404c3d4088646fff8e33310957b5a0a9d41d14/.pre-commit-config.yaml
+
+In particular:
+- copyright header checker (automatically adds them when missing).
+  - https://github.com/MetOffice/dagrunner/blob/main/copyright_check
