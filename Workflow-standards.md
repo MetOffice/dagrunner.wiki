@@ -60,7 +60,7 @@ In particular:
 Using githubs native markdown rendering capability.  Just needed a small script to extract docstrings to generate reference documentation.
 https://github.com/MetOffice/dagrunner/wiki/DAGrunner-documentation
 
-## Handling other repositories containing partner development branches
+## Handling other repositories containing parallel development branches
 
 Working practices around naming conventions in those other repositories and the action automatically checking out the relevant branch and prioritising your personal fork too.
 
