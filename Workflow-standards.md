@@ -73,16 +73,7 @@ For this reason, it is suggested a dependent improver development branch has
 the same name as the `repoA` development branch that depends on it.
 To better explain this concept, see the following:
 
-```mermaid
-graph LR
-    pbranch["get repoA PR branch name<br>($REPOA_BRANCH_NAME)"] --> ibranch{"repo=repoB<br>owner=user (fork)<br>branch=$REPOA_BRANCH_NAME<br><br>branch exists?"}
-    ibranch --> |yes| checkouta["checkout repoB branch"]
-    ibranch --> |no| query_pb_met{"repo=repoB<br>owner=MetOffice<br>branch=$REPOA_BRANCH_NAME<br><br>branch exists?"}
-    query_pb_met --> |yes| checkoutb["checkout repoB branch"]
-    query_pb_met --> |no| query_master_met{"repo=repoB<br>owner=MetOffice<br>branch=master<br><br>branch exists?"}
-    query_master_met --> |yes| checkoutc["checkout repoB branch"]
-    query_master_met --> |no| fail["failure<br>exit 1"]
-```
+[![](https://mermaid.ink/img/pako:eNqlk01PAjEQhv9KM_EACRy8EsEsSuJBPrIerdl0u7Nsg23X2W6UAP_ddheCEYwYe2gn03nfeZpMNyBthjCAJYmyYI8xN8yvMiVhZPHMYYmOEZY2YouYtVlmhMablEadq3iymEfJOI5mdw_JLJpOuhxeWL8_Yqqt3XAI6mHYxkFj3w3SsK6QWCe3tOqGZFs7PLULl8cChh-qctUth12LuW_SNNyusdoyWaBc2doJj36IG_7xHt7zndEau2VvNdI6KdNEo_sBe4punudK4n-gv_Y5Q57-Sn5qcMTXonJIf3xCK7oI--h_Bl1eiP7dJODnQr16eThqauA8gGPXjRR6oJG0UJmf1E2w4uAK1Mhh4MNM0IoDNztfJ2pnn9ZGwsBRjT2oy0w4vFfCD7g-JDFTztK0nfzmA-w-AQuVDYo?type=png)](https://mermaid.live/edit#pako:eNqlk01PAjEQhv9KM_EACRy8EsEsSuJBPrIerdl0u7Nsg23X2W6UAP_ddheCEYwYe2gn03nfeZpMNyBthjCAJYmyYI8xN8yvMiVhZPHMYYmOEZY2YouYtVlmhMablEadq3iymEfJOI5mdw_JLJpOuhxeWL8_Yqqt3XAI6mHYxkFj3w3SsK6QWCe3tOqGZFs7PLULl8cChh-qctUth12LuW_SNNyusdoyWaBc2doJj36IG_7xHt7zndEau2VvNdI6KdNEo_sBe4punudK4n-gv_Y5Q57-Sn5qcMTXonJIf3xCK7oI--h_Bl1eiP7dJODnQr16eThqauA8gGPXjRR6oJG0UJmf1E2w4uAK1Mhh4MNM0IoDNztfJ2pnn9ZGwsBRjT2oy0w4vFfCD7g-JDFTztK0nfzmA-w-AQuVDYo)
 
 Demonstrated this working successfully in [improver_suite](https://github.com/MetOffice/improver_suite) and [paraflow].(https://github.com/MetOffice/paraflow)
 
