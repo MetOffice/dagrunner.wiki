@@ -89,3 +89,24 @@ Even constructing a URL pointing to the action job output step was involved.
 
 - rose/cylc environment action (creates a rose/cylc environment by simply specifying the version).
   - There is more to rose/cylc setup than simply a conda environment (wrapper scripts etc.).
+
+Making the following private repositories public (complete the request following this meeting, if no objections):
+
+Hopes of raising standards, avoiding duplication and raising awareness.
+
+- https://github.com/MetOffice/pre-commit-hooks
+- https://github.com/MetOffice/actions-common
+
+Potentially a repository for the simple markdown ref documentation parser.
+
+A repository for functionality used across our repositories for generating argparse from a function/class:
+
+```python
+    args, kwargs = function_to_argparse_parse_args(<function/class>)
+    <function/class>(**args, **kwargs)()
+```
+Supports all native python types and also *args, **kwargs etc. with optional arguments too, without any clize.
+
+More:
+
+`pyproject.toml`, pip installable, managing installations for lower bound package pinning through `pyproject.toml`  - `pip install .[lower]`
