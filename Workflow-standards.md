@@ -94,8 +94,8 @@ Making the following private repositories public (complete the request following
 
 Hopes of raising standards, avoiding duplication and raising awareness.
 
-- https://github.com/MetOffice/pre-commit-hooks
-- https://github.com/MetOffice/actions-common
+- https://github.com/MetOffice/pp-pre-commit-hooks
+- https://github.com/MetOffice/pp-actions-common
 
 Potentially a repository for the simple markdown ref documentation parser.
 
