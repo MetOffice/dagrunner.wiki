@@ -1,6 +1,6 @@
 ## Test coverage reporting
 
-An approach using native github actions and no external service.
+An approach using native github actions and with no dependence on external service (suitable for public/private repo.).
 
 ### UI
 
@@ -11,8 +11,6 @@ PR comment when coverage decreases:
 View the full coverage report html by looking at the uploaded artifact:
 
 <img src="https://github.com/user-attachments/assets/3744ea21-f0f3-4c62-8a6c-b3a90d40c749" width="40%">
-
-(in future, an approach to achieving this is to potentially push it to a special branch for this purpose, potentially with an action to auto clear-out such branches after say 30days)
 
 View your pytest coverage report:
 
@@ -41,6 +39,10 @@ View your pytest coverage report:
 
 Look at the dagrunner github action [here](https://github.com/MetOffice/dagrunner/blob/09404c3d4088646fff8e33310957b5a0a9d41d14/.github/workflows/tests.yml#L83-L149)
 
+### ToDo
+
+Pushing the coverage report to a special branch, avoiding the user from having to download the artifact.  This will mean that the coverage report is directly viewable through github (linked to it from the bot comment).
+
 ## pre-commit usage
 
 https://github.com/MetOffice/dagrunner/blob/09404c3d4088646fff8e33310957b5a0a9d41d14/.pre-commit-config.yaml
@@ -50,7 +52,7 @@ In particular:
 - ruff linter.
 - copyright header checker (automatically adds them when missing).
   - https://github.com/MetOffice/dagrunner/blob/main/copyright_check
-- Check `__init__.py` files present under all subpackages.
+- Check `__init__.py` files present under all sub-packages.
   - https://github.com/metoppv/improver/blob/74ded1ce5c42bd9ce5f1ea2ca43e6b0e129be5e7/init_check
 
 ## documentation
@@ -75,9 +77,9 @@ To better explain this concept, see the following:
 graph LR
     pbranch["get repoA PR branch name<br>($REPOA_BRANCH_NAME)"] --> ibranch{"repo=repoB<br>owner=user (fork)<br>branch=$REPOA_BRANCH_NAME<br><br>branch exists?"}
     ibranch --> |yes| checkouta["checkout repoB branch"]
-    ibranch --> |no| query_pb_met{"repo=repoB<br>owner=metoppv<br>branch=$REPOA_BRANCH_NAME<br><br>branch exists?"}
+    ibranch --> |no| query_pb_met{"repo=repoB<br>owner=MetOffice<br>branch=$REPOA_BRANCH_NAME<br><br>branch exists?"}
     query_pb_met --> |yes| checkoutb["checkout repoB branch"]
-    query_pb_met --> |no| query_master_met{"repo=repoB<br>owner=metoppv<br>branch=master<br><br>branch exists?"}
+    query_pb_met --> |no| query_master_met{"repo=repoB<br>owner=MetOffice<br>branch=master<br><br>branch exists?"}
     query_master_met --> |yes| checkoutc["checkout repoB branch"]
     query_master_met --> |no| fail["failure<br>exit 1"]
 ```
