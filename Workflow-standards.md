@@ -48,3 +48,5 @@ https://github.com/MetOffice/dagrunner/blob/09404c3d4088646fff8e33310957b5a0a9d4
 In particular:
 - copyright header checker (automatically adds them when missing).
   - https://github.com/MetOffice/dagrunner/blob/main/copyright_check
+- Check `__init__.py` files present under all subpackages.
+  - https://github.com/metoppv/improver/blob/74ded1ce5c42bd9ce5f1ea2ca43e6b0e129be5e7/init_check
