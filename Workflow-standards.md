@@ -85,3 +85,11 @@ graph LR
 ```
 
 Demonstrated this working successfully in [improver_suite](https://github.com/MetOffice/improver_suite) and [paraflow].(https://github.com/MetOffice/paraflow)
+
+## Presenting differences between package builds
+
+<img src="https://github.com/user-attachments/assets/5e5d0c4b-3072-459e-af33-40ec99ed6e49" width="40%">
+
+<img src="https://github.com/user-attachments/assets/4335a58f-294d-48e7-a4be-5002972e5ed8" width="40%">
+
+Even constructing a URL pointing to the action job output step was involved.
