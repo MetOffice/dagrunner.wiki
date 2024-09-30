@@ -1,0 +1,42 @@
+## Test coverage reporting
+
+An approach using native github actions and no external service.
+
+### UI
+
+PR comment when coverage decreases:
+
+<img src="https://github.com/user-attachments/assets/17b9d6d5-9320-4e2f-9d99-6802987487a4" width="40%">
+
+View the full coverage report html by looking at the uploaded artifact:
+
+<img src="https://github.com/user-attachments/assets/3744ea21-f0f3-4c62-8a6c-b3a90d40c749" width="40%">
+
+(in future, an approach to achieving this is to potentially push it to a special branch for this purpose, potentially with an action to auto clear-out such branches after say 30days)
+
+View your pytest coverage report:
+
+<img src="https://github.com/user-attachments/assets/0a8daffe-d1ec-4431-a86d-ab022eafce7f" width="40%">
+<img src="https://github.com/user-attachments/assets/6875dc28-ecfb-4f9f-a5b3-77a6fdc2e847" width="40%">
+
+### How is this done
+
+1. run pytest coverage report, generating a html report as well as capturing the stdout summary (writing that to a file).
+
+    ```
+    pytest --cov=dagrunner --cov-report=term --cov-report=html | tee coverage_output.txt; test ${PIPESTATUS[0]} -eq 0
+    ```
+2. Get coverage report for master/main.
+  - if master/main has changed:
+    - Checkout master/main
+    - Run pytest coverage report.
+  - else:
+    - Get cached coverage report.
+3. Compare coverage reports.
+  - if Coverage has decreases:
+    - Submit a bot comment to the PR with details of this decrease.
+    - Upload stdout summary file and html coverage report build as artifact.
+  - else:
+    - Do nothing.
+
+Look at the dagrunner github action [here](https://github.com/MetOffice/dagrunner/blob/09404c3d4088646fff8e33310957b5a0a9d41d14/.github/workflows/tests.yml#L83-L149)
