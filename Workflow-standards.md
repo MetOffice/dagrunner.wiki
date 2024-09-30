@@ -52,3 +52,7 @@ In particular:
   - https://github.com/MetOffice/dagrunner/blob/main/copyright_check
 - Check `__init__.py` files present under all subpackages.
   - https://github.com/metoppv/improver/blob/74ded1ce5c42bd9ce5f1ea2ca43e6b0e129be5e7/init_check
+
+## documentation
+
+https://github.com/MetOffice/dagrunner/wiki/DAGrunner-documentation
