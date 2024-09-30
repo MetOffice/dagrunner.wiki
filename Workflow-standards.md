@@ -46,6 +46,8 @@ Look at the dagrunner github action [here](https://github.com/MetOffice/dagrunne
 https://github.com/MetOffice/dagrunner/blob/09404c3d4088646fff8e33310957b5a0a9d41d14/.pre-commit-config.yaml
 
 In particular:
+- ruff formatter (drop-in replace to black).
+- ruff linter.
 - copyright header checker (automatically adds them when missing).
   - https://github.com/MetOffice/dagrunner/blob/main/copyright_check
 - Check `__init__.py` files present under all subpackages.
