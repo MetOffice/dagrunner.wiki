@@ -1,8 +1,8 @@
-Sphinx syntax and subsequently building documentation can be fraught with frustration and burden.  It is for this reason that it was decided to experiment with an alternative approach, which is to take advantage of native [github markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) rendering support.
+Sphinx syntax (reST) and subsequently building documentation with it can be fraught with frustration and burden.  It is for this reason that it was decided to experiment with an alternative approach, which is to take advantage of native [github markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) rendering support.
 
 ## Reference documentation
 
-A script has been written to generate markdown reference documentation from a python package.  This python script is available at [docs/gen_docs](https://github.com/MetOffice/dagrunner/blob/main/docs/gen_docs).  This is a WIP and will likely improve over time.  It may also become pulled out into its own repository if deemed useful elsewhere.  For DAGrunner, writing to the current working directory (docs), this would be done as follows:
+A script has been written to scrape and generate markdown reference documentation from our python files.  This python script is available at [docs/gen_docs](https://github.com/MetOffice/dagrunner/blob/main/docs/gen_docs).  This is a WIP and will likely improve over time.  It may also become pulled out into its own repository if deemed useful elsewhere.  For DAGrunner, writing to the current working directory (docs), this would be done as follows:
 
     gen_docs dagrunner .
 
@@ -13,6 +13,13 @@ Additionally an index file is generated `<package>_index.md`
 For DAGrunner, see [here](https://github.com/MetOffice/dagrunner/tree/main/docs)
 
 ![image](https://github.com/MetOffice/dagrunner/assets/2071643/32714e11-25d7-4301-a5e3-c5c0c4065f79)
+
+## Building the documentation
+
+Whilst the above demonstrates manually building the documentation.  This is unlikely to be necessary.
+
+When making a pull request to DAGrunner, each push will trigger a github action to build the documentation and push the built documentation to your branch.
+This way, the built documentation itself can be reviewed critically as part of the changes represented by that pull request.
 
 ## Guide to the reference documentation
 
