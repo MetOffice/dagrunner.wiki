@@ -19,7 +19,7 @@ For DAGrunner, see [here](https://github.com/MetOffice/dagrunner/tree/main/docs)
 Whilst the above demonstrates manually building the documentation.  This is unlikely to be necessary.
 
 When making a pull request to DAGrunner, each push will trigger a github action to build the documentation and push the built documentation to your branch.
-This way, the built documentation itself can be reviewed critically as part of the changes represented by that pull request.
+This way, the built documentation itself can be reviewed critically as part of the changes included in your pull request.
 
 ## Guide to the reference documentation
 
@@ -46,3 +46,21 @@ Syntax of the `dagrunner.execute_graph.plugin_executor` docstring (see [here](ht
 ![image](https://github.com/MetOffice/dagrunner/assets/2071643/f218526a-4fff-4e44-857e-7c6f4c685641)
 
 Note that any [github flavoured markdown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) is supported and module/function/class/method docstrings are parsed and included in the resulting reference documentation files.
+
+
+---
+
+
+Documentation is handled much like any other Python library’s docs. While many projects embed reStructuredText that Sphinx converts into .rst files, we instead embed Markdown directly in the source and generate .md files without using Sphinx. This leverages native Markdown rendering in places like GitHub and most IDEs.
+
+A custom script located at docs/gen_docs creates the Markdown reference docs from the Python files. To build the docs, run:
+
+gen_docs dagrunner .
+The command produces a Markdown file for each module using the pattern
+<package>.<subpackage>.<module>.md.
+
+It also creates an index file named <package>_index.md, which provides an overview and links to all modules, classes, and functions.
+
+For the DAGrunner project, see the generated docs [here](https://github.com/MetOffice/dagrunner/tree/main/docs).
+
+In practice, you rarely need to run this manually. When you open a pull request for DAGrunner, a GitHub Action automatically runs the script, builds the documentation, and pushes the resulting Markdown files to your branch. This lets reviewers examine the updated docs alongside the code changes.
